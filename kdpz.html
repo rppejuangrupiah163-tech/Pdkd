@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GATE_ACCESS</title>
+    <style>
+        body { background:#000; color:#0f0; font-family:monospace; text-align:center; padding-top:150px; }
+        input { background:#000; border:1px solid #0f0; color:#0f0; padding:10px; margin:10px; }
+        button { background:#0f0; border:none; padding:10px 20px; cursor:pointer; }
+    </style>
+</head>
+<body>
+    <h2>MASUKIN KODE NYA</h2>
+    <input type="text" id="pw" placeholder="Password...">
+    <br>
+    <button onclick="verify()">ACCESS</button>
+
+    <script>
+        function verify() {
+            var p = document.getElementById('pw').value.toLowerCase();
+            // Web acak kalau salah
+            var randomWeb = [
+                "https://www.youtube.com/watch?v=dQw4w9WgXcQ", // Rickroll
+                "https://salahweb.com",
+                "https://mati.in",
+                "https://google.com/search?q=kenapa+saya+bodoh"
+            ];
+            var pick = randomWeb[Math.floor(Math.random() * randomWeb.length)];
+
+            if (p === "salah web") {
+                alert("SELAMAT! LU MENANG!");
+                window.location.href = "https://wa.me/628chatdcgw?text=BRO%20GW%20MENANG"; 
+            } else {
+                alert("SALAH! LEMPAR KE DIMENSI LAIN!");
+                window.location.href = pick;
+            }
+        }
+    </script>
+</body>
+</html>
